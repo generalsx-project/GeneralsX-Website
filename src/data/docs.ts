@@ -35,7 +35,7 @@ export const docGroups = [
 			},
 			{
 				title: 'macOS build guide',
-				description: 'Build the Vulkan-backed Apple Silicon application bundles.',
+				description: 'Build the native Metal-backed Apple Silicon application bundles.',
 				href: 'https://github.com/fbraz3/GeneralsX/blob/main/docs/BUILD/MACOS.md',
 			},
 			{

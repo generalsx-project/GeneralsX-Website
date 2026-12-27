@@ -17,6 +17,7 @@ export const site = {
 	issues: 'https://github.com/fbraz3/GeneralsX/issues',
 	newIssue: 'https://github.com/fbraz3/GeneralsX/issues/new/choose',
 	discussions: 'https://github.com/fbraz3/GeneralsX/discussions',
+	discord: 'https://discord.gg/QD6qy4Uq6',
 	contributing: 'https://github.com/fbraz3/GeneralsX/blob/main/CONTRIBUTING.md',
 	sponsor: 'https://github.com/sponsors/fbraz3',
 	license: 'https://github.com/fbraz3/GeneralsX/blob/main/LICENSE.md',
