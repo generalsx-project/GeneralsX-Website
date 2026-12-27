@@ -87,7 +87,7 @@ const platforms: Platform[] = ['Linux', 'macOS', 'Windows'];
 				}
 
 				<div class="arch-card__group">
-					<span class="micro">Browser · WebAssembly + WebGPU (Single-Player)</span>
+					<span class="micro">Browser · WebAssembly + WebGPU / WebGL2 (Single-Player)</span>
 					<div class="arch-card__pills">
 						<a href={site.playOnline} target="_blank" rel="noreferrer">Play Zero Hour in Browser ↗</a>
 					</div>
@@ -126,8 +126,8 @@ const platforms: Platform[] = ['Linux', 'macOS', 'Windows'];
 				<FeatureCard
 					number="01"
 					meta="Graphics"
-					title="DXVK & Vulkan"
-					description="Translates the original Direct3D 8 renderer onto Vulkan for native Linux and macOS performance."
+					title="Modular graphics drivers"
+					description="Native Direct3D 11 (Windows), Metal (macOS), Vulkan (Linux), and WebGPU/WebGL2 (browser) drivers, plus runtime-selectable DXVK, OpenGL 3.3, and d3d8to9 fallbacks."
 				/>
 				<FeatureCard
 					number="02"
@@ -139,7 +139,7 @@ const platforms: Platform[] = ['Linux', 'macOS', 'Windows'];
 					number="03"
 					meta="Audio + video"
 					title="Open media stack"
-					description="OpenAL, MiniAudio, and FFmpeg replace legacy proprietary audio and video codecs."
+					description="MiniAudio and FFmpeg replace legacy proprietary audio and video codecs across every platform."
 				/>
 			</div>
 		</div>
@@ -155,14 +155,14 @@ const platforms: Platform[] = ['Linux', 'macOS', 'Windows'];
 			<div class="ecosystem__grid">
 				<article class="ecosystem-card ecosystem-card--online" data-reveal>
 					<div class="ecosystem-card__top">
-						<span class="micro">WebAssembly + WebGPU</span>
+						<span class="micro">WebAssembly + WebGPU / WebGL2</span>
 						<span class="ecosystem-badge">Single-Player</span>
 					</div>
 					<h3>Play Zero Hour in Browser</h3>
 					<p>
 						Play Command &amp; Conquer: Generals — Zero Hour directly in your browser at
-						play.generalsx.org with WebAssembly and WebGPU. Currently single-player—no
-						desktop installation required.
+						play.generalsx.org with WebAssembly and WebGPU / WebGL2. Currently
+						single-player—no desktop installation required.
 					</p>
 					<div class="ecosystem-card__links">
 						<a href={site.playOnline} target="_blank" rel="noreferrer">Play Now ↗</a>
@@ -251,7 +251,10 @@ const platforms: Platform[] = ['Linux', 'macOS', 'Windows'];
 					<div><strong>64-bit</strong><span>modern platform target</span></div>
 				</div>
 				<div class="button-row">
-					<a class="button button--primary" href={site.repository} target="_blank" rel="noreferrer">
+					<a class="button button--primary" href={site.discord} target="_blank" rel="noreferrer">
+						Join Discord <span aria-hidden="true">↗</span>
+					</a>
+					<a class="button" href={site.repository} target="_blank" rel="noreferrer">
 						Explore the source <span aria-hidden="true">↗</span>
 					</a>
 					<a class="button" href={site.discussions} target="_blank" rel="noreferrer">
